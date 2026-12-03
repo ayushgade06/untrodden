@@ -6,10 +6,10 @@
 
 **Links**
 - App listing: https://developers.reddit.com/apps/untrodden-game
-- Demo subreddit: https://www.reddit.com/r/UntroddenGame (fill in once installed)
-- Demo post: (link to today's "Untrodden #N" post)
+- Demo subreddit: https://www.reddit.com/r/UntroddenGame
+- Demo post: https://www.reddit.com/r/UntroddenGame/comments/1ybzg0q (lake #1; link the latest daily post at submission time)
 - Video (< 1 min): (YouTube link)
-- Repo: (public GitHub link, MIT)
+- Repo: https://github.com/ayushgade06/untrodden (MIT)
 
 ---
 
@@ -69,9 +69,9 @@ Streak-reminder notifications once eligible, seasonal lakes, a mod-curated "Lake
 Feed card · play screen mid-route · trail-map bloom · result card · leaderboard · Lake Forge.
 
 ## Final checklist
-- [ ] App installed on r/UntroddenGame (public, < 200 members), today's lake live
+- [x] App installed on r/UntroddenGame (public, < 200 members), today's lake live
 - [ ] The midnight job has posted on 2 consecutive days with no manual action
-- [ ] Public GitHub repo pushed (MIT)
+- [x] Public GitHub repo pushed (MIT)
 - [ ] Video uploaded (public, < 1 min)
 - [ ] Devpost form submitted before **Dec 8, 6:00 pm PT** (target: Dec 8 18:00 IST)
 - [ ] App NOT published (upload only)
