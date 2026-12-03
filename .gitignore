@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+dist
+.env
+.env
+*.log
+
+# local planning notes (kept private)
+HACKATHON_PROJECT_PLAN.md
+AGENTS.md
