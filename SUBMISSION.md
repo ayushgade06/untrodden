@@ -6,9 +6,8 @@
 
 **Links**
 - App listing: https://developers.reddit.com/apps/untrodden-game
-- Demo subreddit: https://www.reddit.com/r/UntroddenGame
-- Demo post: https://www.reddit.com/r/UntroddenGame/comments/1ybzg0q (lake #1; link the latest daily post at submission time)
-- Video (< 1 min): (YouTube link)
+- Demo subreddit: https://www.reddit.com/r/untrodden_game_dev/
+- Video (< 1 min): https://youtu.be/l9ysOjOsYWY
 - Repo: https://github.com/ayushgade06/untrodden (MIT)
 
 ---
@@ -58,7 +57,7 @@ Streak-reminder notifications once eligible, seasonal lakes, a mod-curated "Lake
 ## Video plan (< 60 s)
 | Time | Shot | Caption |
 |---|---|---|
-| 0–5 s | Feed card in r/UntroddenGame | "Every day, one frozen lake." |
+| 0–5 s | Feed card in r/untrodden_game_dev | "Every day, one frozen lake." |
 | 5–20 s | Tap Play, glowing rings, 6 slides onto the lantern | "Slide your stone to the lantern in exactly 6 moves." |
 | 20–35 s | Lock in → trail map blooms → "Walked by N of M" + tier stamp | "But the real game: find the route nobody else took." |
 | 35–45 s | Discovery meter, then a share in the thread, then flair | "Together, the community uncovers every route." |
@@ -69,9 +68,9 @@ Streak-reminder notifications once eligible, seasonal lakes, a mod-curated "Lake
 Feed card · play screen mid-route · trail-map bloom · result card · leaderboard · Lake Forge.
 
 ## Final checklist
-- [x] App installed on r/UntroddenGame (public, < 200 members), today's lake live
+- [x] App installed on r/untrodden_game_dev (public, < 200 members), today's lake live
 - [ ] The midnight job has posted on 2 consecutive days with no manual action
 - [x] Public GitHub repo pushed (MIT)
-- [ ] Video uploaded (public, < 1 min)
-- [ ] Devpost form submitted before **Dec 8, 6:00 pm PT** (target: Dec 8 18:00 IST)
+- [x] Video uploaded (public, < 1 min)
+- [x] Devpost form submitted before **Dec 8, 6:00 pm PT** (target: Dec 8 18:00 IST)
 - [ ] App NOT published (upload only)

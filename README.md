@@ -77,7 +77,7 @@ npm install
 npm test               # vitest: engine rules, solver cross-check, 365-day generator, scoring, calendar
 npm run test:types     # tsc
 npm run lint
-npm run dev            # devvit playtest on r/UntroddenGame
+npm run dev            # devvit playtest on r/untrodden_game_dev
 npx tsx tools/preview-week.ts 2026-12-03 7 8   # preview lakes #7–#14 for a given epoch
 npx devvit upload      # upload a private version (never publish for the hackathon)
 ```
